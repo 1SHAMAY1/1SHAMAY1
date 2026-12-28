@@ -1,8 +1,8 @@
 <h1 align="center">⚡ SHANKHARAJ DATTA (1SHAMAY1)</h1>
-<h3 align="center">Systems &amp; Silicon Engineer • C++ &amp; SystemVerilog • Low-Level &amp; AI</h3>
+<h3 align="center">Systems, Engine &amp; Silicon Engineer • C++20 &amp; SystemVerilog • UE5 &amp; Graphics</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&color=00A3FF&center=true&vCenter=true&width=700&lines=RTL+Design+%26+Silicon+Architect;Embedded+Systems+%26+Driver+Developer;Gameplay+Systems+%26+Physics+Engineer;C%2B%2B+%26+SystemVerilog+Enthusiast;Building+High-Performance+Swarms" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&color=00A3FF&center=true&vCenter=true&width=700&lines=Game+Engine+%26+IGDE+Architect;RTL+Design+%26+Silicon+Systems;Immediate-Mode+UI+%26+Physics+Engineer;Unreal+Engine+5+Plugin+Developer;C%2B%2B20+%26+SystemVerilog+Enthusiast" />
 </p>
 
 <p align="center">
@@ -15,15 +15,15 @@
 ---
 
 # 🧩 About Me
-I design **high-performance systems** across the stack—from synthesizable **RTL SoC interconnects** and **SIMT GPU architectures** to **bare-metal C drivers**, **data-oriented physics engines (ECS)**, and **distributed AI swarms**.
+I build **high-performance systems** across the stack—from **C++20 game engines, immediate-mode UI, and XPBD physics** to **Unreal Engine 5 plugin suites**, synthesizable **RTL SoC interconnects**, and **bare-metal C drivers**.
 
 # 🛠 Tech Stack
 | Area | Technologies |
 | --- | --- |
-| **Languages &amp; HDLs** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1A5F7A?style=flat) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| **Languages &amp; HDLs** | ![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat&logo=cplusplus&logoColor=white) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1A5F7A?style=flat) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![HLSL/GLSL](https://img.shields.io/badge/HLSL%20%2F%20GLSL-5586A4?style=flat) |
+| **Engines &amp; Graphics** | ![UE5](https://img.shields.io/badge/Unreal_Engine_5-313131?style=flat&logo=unrealengine&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat&logo=opengl&logoColor=white) ![Vulkan](https://img.shields.io/badge/Vulkan-AC162C?style=flat&logo=vulkan&logoColor=white) ![DX11](https://img.shields.io/badge/DirectX_11-107C10?style=flat) ![Metal](https://img.shields.io/badge/Metal-000000?style=flat&logo=apple&logoColor=white) ![Raylib](https://img.shields.io/badge/Raylib-1E78C7?style=flat) |
 | **Hardware &amp; VLSI** | ![AXI4](https://img.shields.io/badge/AXI4_Protocol-007ACC?style=flat) ![Yosys](https://img.shields.io/badge/Yosys_Synthesis-FF6B6B?style=flat) ![Riviera Pro](https://img.shields.io/badge/Riviera_PRO-00A86B?style=flat) ![Bare-Metal C](https://img.shields.io/badge/Bare--Metal_C-8A2BE2?style=flat) ![MMIO](https://img.shields.io/badge/MMIO-D2A200?style=flat) |
-| **Engines &amp; AI** | ![UE5](https://img.shields.io/badge/Unreal_Engine_5-313131?style=flat&logo=unrealengine&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat&logo=opengl&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![Raylib](https://img.shields.io/badge/Raylib-1E78C7?style=flat) |
-| **Paradigms** | ![OOP](https://img.shields.io/badge/OOPs-007ACC?style=flat) ![DOD/ECS](https://img.shields.io/badge/DOD_/_ECS-00A86B?style=flat) ![SIMT](https://img.shields.io/badge/SIMT_/_Vector-8A2BE2?style=flat) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-E34F26?style=flat) |
+| **Paradigms** | ![OOP](https://img.shields.io/badge/OOP-007ACC?style=flat) ![DOD/ECS](https://img.shields.io/badge/DOD_/_ECS-00A86B?style=flat) ![SIMT](https://img.shields.io/badge/SIMT_/_Vector-8A2BE2?style=flat) ![Immediate-Mode UI](https://img.shields.io/badge/Immediate--Mode_UI-E34F26?style=flat) |
 
 ---
 
@@ -31,26 +31,24 @@ I design **high-performance systems** across the stack—from synthesizable **RT
 
 | Track | Project | Summary | Stack |
 | --- | --- | --- | --- |
+| **Engine** | [⏱️ **TimeEngine**](https://github.com/1SHAMAY1/TimeEngine) | Cross-platform C++20 IGDE unifying ECS runtime, 32 built-in editors, Velox &amp; ForgeUI | `C++20` `ECS` |
+| **UI** | [🎨 **ForgeUI**](https://github.com/TimeEngineOrg/ForgeUI) | Zero-heap immediate-mode C++20 GUI library with SoA flexbox &amp; 1-DC SDF/MSDF shaders | `C++20` `5 Backends` |
+| **Physics** | [⚡ **Velox**](https://github.com/1SHAMAY1/Velox) | Data-oriented 2D physics engine with custom ECS, XPBD solver &amp; spatial hash grid | `C++` `ECS` `Raylib` |
+| **UE5** | [🧰 **Unreal Essential Suite**](https://github.com/1SHAMAY1/Unreal-Essential-Suite) | 8 modular UE5 C++/BP plugins (locomotion, camera, quest, inventory, UI &amp; tools; 110 tests) | `UE5` `C++` |
 | **Silicon** | [🌐 **UMA SoC Interconnect**](https://github.com/1SHAMAY1/UMA_SoC_Interconnect) | 2×1 AXI4 crossbar + unified memory controller with GPU-priority arbitration | `SystemVerilog` `AXI4` |
 | **Silicon** | [🏎️ **GPU Compute Core**](https://github.com/1SHAMAY1/GPU_Compute_Core) | 32-lane SIMT SM paired with a hardware Ray-Tracing Compute Unit (RTCU) | `SystemVerilog` `SIMT` |
 | **Drivers** | [💻 **Graphics Driver API**](https://github.com/1SHAMAY1/Graphics_Driver_API) | Bare-metal C GPU driver with MMIO registers and 256-entry command ring buffer | `C` `MMIO` |
-| **Physics** | [⚡ **Velox**](https://github.com/1SHAMAY1/Velox) | Data-oriented 2D physics engine with custom ECS, XPBD solver &amp; spatial hash grid | `C++` `ECS` `Raylib` |
-| **Engines** | [🦾 **Character Locomotion**](https://github.com/1SHAMAY1/Plugin-CharacterLocomotionSystem) | UE5 procedural &amp; physics-based parkour plugin (vault, climb, mantle, wall-run) | `UE5` `C++` |
-| **AI** | [🕸️ **SYNAPSE**](https://github.com/1SHAMAY1/SYNAPSE) | Decentralized swarm intelligence framework with consensus &amp; async routing | `AI` `Swarm` |
-| **AI** | [🧬 **CORTEX**](https://github.com/1SHAMAY1/CORTEX) | GPU-accelerated multi-agent swarm research platform (SEMAL + SQLite vault) | `PyTorch` `CUDA` |
-| **ML** | [🔋 **AI Battery Health**](https://github.com/1SHAMAY1/AI_Battery_Health) | LSTM/GRU predictive diagnostics for Li-ion SoH, RUL &amp; thermal risk | `Python` `DL` |
 
 <details>
 <summary><b>📋 Technical specs &amp; architecture details</b> (click to expand)</summary>
 
+- **TimeEngine** – Integrated Game Development Environment (IGDE) in C++20 with 39 ECS scene components, Velox XPBD physics, batched `Renderer2D`, audio, native `ForgeUI` (`TimeGUI`/`TimeHUD`), TScript/C++ hybrid tooling, 32 asset editors, `TimeEngineCLI`, and 4 Shipping plugins ([Docs](https://1shamay1.github.io/TimeEngine/)).
+- **ForgeUI** – Flex-Oriented Real-time Graphical Engine; zero hot-path allocations (`ForgeArena`), two-pass SoA flexbox solver, 32-byte aligned vertices, single-draw-call SDF/MSDF uber-shader, and native DX11, Metal, OpenGL 3.3+, GLES 3.0 &amp; Vulkan backends.
+- **Velox** – Cache-friendly ECS, XPBD constraint solver, `O(N)` spatial hash broadphase, portable C-API, and real-time Raylib visualizer.
+- **Unreal Essential Suite** – Independently versioned UE5.3–5.5 &amp; 5.8+ plugins (`CharacterLocomotionSystem`, `EnhancedCameraSystem`, `GameplayQuestFramework`, `GameplayInteractionFramework`, `GameplayInventoryFramework`, `CommonFrontendUI`, `ValidateAllAssets`, `TypeMigrator`) with 110 passing tests ([Portal](https://1shamay1.github.io/Unreal-Essential-Suite/)).
 - **UMA SoC Interconnect** – `uma_soc_top` links `axi4_crossbar` (32-bit addr, 256-bit data) to `axi4_uma_controller`. Fixed-priority arbiter favors GPU (`M1`, ID `4'h2`) over CPU (`M0`, ID `4'h1`); supports `s_axi_awburst = 2'b01`, `s_axi_awsize = 3'b101` burst transactions.
 - **GPU Compute Core &amp; RTCU** – `gpu_top` connects `gpu_sm_core` (`WARP_SIZE = 32`, 256-reg VRF, opcode `7'h7B`) to `rtcu_core` FSM (`FETCH_BVH`, `INT_BOX`, `FETCH_TRI`, `INT_TRI`) over a 256-bit unified memory port.
 - **Graphics Driver API** – 32-byte aligned `gpu_cmd_ring_t` at `0x40000000` (256 entries); MMIO map at `0x80000000` (Doorbell `+0x00`, Status `+0x04`, Ring `+0x08`, Head `+0x0C`, Tail `+0x10`); exposes `gpu_init`, `gpu_push_command`, `gpu_ring_doorbell`, `gpu_dispatch_raytracing` (`0x02`).
-- **Velox** – Cache-friendly ECS, XPBD constraint solver, `O(N)` spatial hash broadphase, real-time Raylib demo.
-- **Character Locomotion System** – Modular C++ runtime parkour pipeline blending keyframe animations with physical constraints.
-- **SYNAPSE** – Decentralized workload distribution, lightweight state sync, self-healing task routing, async event pipeline.
-- **CORTEX** – Hybrid SEMAL (PyTorch/CUDA), elite peer imitation + genetic crossover/mutation, batched GPU inference with broad-phase raycast filtering, SQLite checkpoint persistence.
-- **AI Battery Health** – LSTM/GRU temporal degradation modeling combined with thermal/voltage profiles for runaway risk prediction.
 
 </details>
 
@@ -59,7 +57,7 @@ I design **high-performance systems** across the stack—from synthesizable **RT
 # 📊 GitHub Stats &amp; Activity
 
 <p align="center">
-  <b>Top languages:</b> C++ • SystemVerilog • C • Python • GLSL/HLSL
+  <b>Top languages:</b> C++ • SystemVerilog • C • HLSL/GLSL
 </p>
 
 <p align="center">
@@ -85,5 +83,5 @@ I design **high-performance systems** across the stack—from synthesizable **RT
 
 ---
 
-<p align="center"><b>🎯 Currently building:</b> wider SIMT GPU matrix pipelines • multi-threaded Velox solvers • Swarm robotics &amp; edge AI</p>
+<p align="center"><b>🎯 Currently building:</b> TimeEngine IGDE • ForgeUI GPU-resident UI • multi-threaded Velox solvers • Unreal Essential Suite</p>
 <h4 align="center">⭐ If you like my work, consider starring a repository!</h4>

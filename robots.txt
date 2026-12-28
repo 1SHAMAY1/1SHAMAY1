@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://1shamay1.github.io/1SHAMAY1/sitemap.xml

@@ -1,0 +1,26 @@
+# Shankharaj Datta (1SHAMAY1)
+
+> Systems, Engine & Silicon Engineer specializing in C++20 game engines, immediate-mode UI, XPBD physics, Unreal Engine 5 C++ plugins, synthesizable SystemVerilog RTL interconnects, and bare-metal C drivers. Available for contract/freelance work and open-source sponsorship.
+
+- Portfolio: https://1shamay1.github.io/1SHAMAY1/
+- GitHub: https://github.com/1SHAMAY1
+- LinkedIn: https://www.linkedin.com/in/shankharaj-datta-45921a28a/
+- Sponsors: https://github.com/sponsors/1SHAMAY1
+- Hire / Contact: https://github.com/1SHAMAY1/1SHAMAY1/issues/new?title=Contract+%2F+Freelance+Inquiry
+
+## Flagship Projects
+
+- [TimeEngine](https://github.com/1SHAMAY1/TimeEngine) ([Docs](https://1shamay1.github.io/TimeEngine/)): Cross-platform C++20 Integrated Game Development Environment (IGDE) unifying an ECS runtime, 32 built-in asset editors, Velox XPBD physics, native ForgeUI, and TScript/C++ tooling.
+- [ForgeUI](https://github.com/TimeEngineOrg/ForgeUI): Lightweight, zero-heap, data-oriented immediate-mode C++20 GUI library with a two-pass SoA flexbox solver and single-draw-call SDF/MSDF uber-shader across DX11, Metal, OpenGL 3.3+, GLES 3.0, and Vulkan.
+- [Velox](https://github.com/1SHAMAY1/Velox): High-performance 2D physics engine in C++ using Data-Oriented ECS, XPBD constraint solver, O(N) spatial hash broadphase, and portable C-API.
+- [Unreal Essential Suite](https://github.com/1SHAMAY1/Unreal-Essential-Suite) ([Portal](https://1shamay1.github.io/Unreal-Essential-Suite/)): 8 modular, MIT-licensed C++ & Blueprint plugins for UE5 (5.3–5.5 & 5.8+) covering locomotion, camera, quests, interactions, inventory, CommonUI menus, asset validation, and Blueprint-to-C++ migration (110 automated tests).
+- [UMA SoC Interconnect](https://github.com/1SHAMAY1/UMA_SoC_Interconnect): Synthesizable SystemVerilog 2x1 AXI4 crossbar and unified memory controller with GPU-priority arbitration.
+- [GPU Compute Core](https://github.com/1SHAMAY1/GPU_Compute_Core): 32-lane SIMT Streaming Multiprocessor integrated with a hardware Ray-Tracing Compute Unit (RTCU).
+- [Graphics Driver API](https://github.com/1SHAMAY1/Graphics_Driver_API): Bare-metal C GPU device driver with MMIO registers and a 256-entry unified-memory command ring buffer.
+
+## Services
+
+- Unreal Engine 5 C++ plugin development & multiplayer replication
+- Custom C++20 engines, editors, physics & developer tooling
+- Immediate-mode UI, shaders & cross-platform graphics backends
+- SystemVerilog RTL design & bare-metal C device drivers

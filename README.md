@@ -2,11 +2,16 @@
 <h3 align="center">Systems, Engine &amp; Silicon Engineer • C++20 &amp; SystemVerilog • UE5 &amp; Graphics</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&color=00A3FF&center=true&vCenter=true&width=700&lines=Game+Engine+%26+IGDE+Architect;RTL+Design+%26+Silicon+Systems;Immediate-Mode+UI+%26+Physics+Engineer;Unreal+Engine+5+Plugin+Developer;C%2B%2B20+%26+SystemVerilog+Enthusiast" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&color=00A3FF&center=true&vCenter=true&width=700&lines=Game+Engine+%26+IGDE+Architect;Unreal+Engine+5+Plugin+Developer;Immediate-Mode+UI+%26+Physics+Engineer;RTL+Design+%26+Bare-Metal+Driver+Dev;Open+for+Contract+%26+Freelance+Work" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shankharaj-datta-45921a28a/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/shankharaj-datta-45921a28a/" target="_blank"><img alt="Hire Me on LinkedIn" src="https://img.shields.io/badge/Open_for_Work-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/sponsors/1SHAMAY1" target="_blank"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
+  <a href="https://1shamay1.github.io/Unreal-Essential-Suite/" target="_blank"><img alt="UE5 Showcase" src="https://img.shields.io/badge/UE5_Suite-Live_Portal-313131?style=for-the-badge&logo=unrealengine&logoColor=white" /></a>
+</p>
+
+<p align="center">
   <img alt="Followers" src="https://img.shields.io/github/followers/1SHAMAY1?label=Followers&style=social" />
   <img alt="Stars" src="https://img.shields.io/github/stars/1SHAMAY1?label=Stars&style=social" />
   <img alt="Profile Views" src="https://komarev.com/ghpvc/?username=1SHAMAY1&color=blue&label=Views" />
@@ -14,8 +19,12 @@
 
 ---
 
-# 🧩 About Me
-I build **high-performance systems** across the stack—from **C++20 game engines, immediate-mode UI, and XPBD physics** to **Unreal Engine 5 plugin suites**, synthesizable **RTL SoC interconnects**, and **bare-metal C drivers**.
+# 🧩 About Me &amp; Services
+I build **production-grade, high-performance systems**—from **C++20 game engines, immediate-mode UI, and XPBD physics** to **multiplayer UE5 plugin suites**, synthesizable **RTL SoC interconnects**, and **bare-metal C drivers**.
+
+> **💼 Available for freelance / contract work &amp; open-source sponsorship**  
+> **UE5 C++ Plugins &amp; Replication** • **Custom C++20 Tooling &amp; Engines** • **Immediate-Mode UI / Graphics** • **RTL / Bare-Metal Drivers**  
+> 📩 Reach out via [LinkedIn](https://www.linkedin.com/in/shankharaj-datta-45921a28a/) or [open an inquiry issue](https://github.com/1SHAMAY1/1SHAMAY1/issues/new?title=Contract+%2F+Freelance+Inquiry) • 💖 Back my open-source tools via [GitHub Sponsors](https://github.com/sponsors/1SHAMAY1)
 
 # 🛠 Tech Stack
 | Area | Technologies |
@@ -31,10 +40,10 @@ I build **high-performance systems** across the stack—from **C++20 game engine
 
 | Track | Project | Summary | Stack |
 | --- | --- | --- | --- |
-| **Engine** | [⏱️ **TimeEngine**](https://github.com/1SHAMAY1/TimeEngine) | Cross-platform C++20 IGDE unifying ECS runtime, 32 built-in editors, Velox &amp; ForgeUI | `C++20` `ECS` |
+| **Engine** | [⏱️ **TimeEngine**](https://github.com/1SHAMAY1/TimeEngine) ([Docs](https://1shamay1.github.io/TimeEngine/)) | Cross-platform C++20 IGDE unifying ECS runtime, 32 built-in editors, Velox &amp; ForgeUI | `C++20` `ECS` |
 | **UI** | [🎨 **ForgeUI**](https://github.com/TimeEngineOrg/ForgeUI) | Zero-heap immediate-mode C++20 GUI library with SoA flexbox &amp; 1-DC SDF/MSDF shaders | `C++20` `5 Backends` |
 | **Physics** | [⚡ **Velox**](https://github.com/1SHAMAY1/Velox) | Data-oriented 2D physics engine with custom ECS, XPBD solver &amp; spatial hash grid | `C++` `ECS` `Raylib` |
-| **UE5** | [🧰 **Unreal Essential Suite**](https://github.com/1SHAMAY1/Unreal-Essential-Suite) | 8 modular UE5 C++/BP plugins (locomotion, camera, quest, inventory, UI &amp; tools; 110 tests) | `UE5` `C++` |
+| **UE5** | [🧰 **Unreal Essential Suite**](https://github.com/1SHAMAY1/Unreal-Essential-Suite) ([Portal](https://1shamay1.github.io/Unreal-Essential-Suite/)) | 8 modular UE5 C++/BP plugins (locomotion, camera, quest, inventory, UI &amp; tools; 110 tests) | `UE5` `C++` |
 | **Silicon** | [🌐 **UMA SoC Interconnect**](https://github.com/1SHAMAY1/UMA_SoC_Interconnect) | 2×1 AXI4 crossbar + unified memory controller with GPU-priority arbitration | `SystemVerilog` `AXI4` |
 | **Silicon** | [🏎️ **GPU Compute Core**](https://github.com/1SHAMAY1/GPU_Compute_Core) | 32-lane SIMT SM paired with a hardware Ray-Tracing Compute Unit (RTCU) | `SystemVerilog` `SIMT` |
 | **Drivers** | [💻 **Graphics Driver API**](https://github.com/1SHAMAY1/Graphics_Driver_API) | Bare-metal C GPU driver with MMIO registers and 256-entry command ring buffer | `C` `MMIO` |
@@ -83,5 +92,5 @@ I build **high-performance systems** across the stack—from **C++20 game engine
 
 ---
 
-<p align="center"><b>🎯 Currently building:</b> TimeEngine IGDE • ForgeUI GPU-resident UI • multi-threaded Velox solvers • Unreal Essential Suite</p>
-<h4 align="center">⭐ If you like my work, consider starring a repository!</h4>
+<p align="center"><b>🎯 Building:</b> TimeEngine IGDE • ForgeUI • Velox • Unreal Essential Suite &nbsp;|&nbsp; <a href="https://github.com/sponsors/1SHAMAY1"><b>Sponsor</b></a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/shankharaj-datta-45921a28a/"><b>Hire Me</b></a></p>
+<h4 align="center">⭐ If these tools save you time, consider starring a repo or sponsoring!</h4>

@@ -7,7 +7,7 @@ Aesthetic direction: **Engineering Monograph / Technical Datasheet** — restrai
 - `--bg-alt`: `#ece9e0` (subtle surface for code/media frames and table header)
 - `--ink`: `#141413` (primary charcoal ink)
 - `--ink-muted`: `#52504a` (secondary prose and metadata, WCAG AA contrast on `--bg`)
-- `--ink-faint`: `#6f6c64` (index numerals, labels)
+- `--ink-faint`: `#5f5c55` (index numerals, labels)
 - `--rule`: `#d4d0c4` (1px hairline dividers)
 - `--rule-strong`: `#141413` (section-top accent rules)
 - `--accent`: `#b8451e` (single burnt-orange technical accent)

@@ -8,7 +8,7 @@
     --bg-alt: #ece9e0;
     --ink: #141413;
     --ink-muted: #52504a;
-    --ink-faint: #6f6c64;
+    --ink-faint: #5f5c55;
     --rule: #d4d0c4;
     --rule-strong: #141413;
     --accent: #b8451e;
@@ -403,6 +403,7 @@ code {
     color: var(--ink-faint);
     line-height: 1.3;
     margin-top: 0.15rem;
+    overflow-wrap: break-word;
 }
 
 /* Benchmarks Table */

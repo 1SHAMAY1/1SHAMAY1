@@ -1,6 +1,6 @@
 # Design System — Shankharaj Datta (`1SHAMAY1`)
 
-Aesthetic direction: **Engineering Monograph / Technical Datasheet** — restrained, fast, print-inspired static HTML/CSS focused on real artifacts, architecture, and measured benchmarks. Follows the visitor's **device theme** (`prefers-color-scheme: light | dark`) by default with an optional `Auto / Light / Dark` override.
+Aesthetic direction: **Engineering Monograph / Technical Datasheet** — restrained, fast, print-inspired static HTML/CSS focused on real artifacts, architecture, and measured benchmarks. Follows the visitor's **device theme** (`prefers-color-scheme: light | dark`) automatically with no visible toggle.
 
 ## Color Tokens — Light (Engineering Paper)
 - `--bg`: `#f4f2ec` (warm engineering paper)

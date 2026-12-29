@@ -25,9 +25,9 @@
     --measure: 980px;
 }
 
-/* Dark — Warm Matte Charcoal (follows device theme when no manual override) */
+/* Dark — Warm Matte Charcoal (follows device theme automatically) */
 @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
+    :root {
         --bg: #141412;
         --bg-alt: #1e1d1a;
         --ink: #eceae4;
@@ -40,25 +40,6 @@
         --highlight-bg: rgba(224, 113, 69, 0.10);
         --link-underline-accent: rgba(224, 113, 69, 0.45);
     }
-}
-
-:root[data-theme="dark"] {
-    color-scheme: dark;
-    --bg: #141412;
-    --bg-alt: #1e1d1a;
-    --ink: #eceae4;
-    --ink-muted: #b5b1a7;
-    --ink-faint: #989388;
-    --rule: #32302b;
-    --rule-strong: #eceae4;
-    --accent: #e07145;
-    --accent-hover: #f08b62;
-    --highlight-bg: rgba(224, 113, 69, 0.10);
-    --link-underline-accent: rgba(224, 113, 69, 0.45);
-}
-
-:root[data-theme="light"] {
-    color-scheme: light;
 }
 
 *,
@@ -142,12 +123,6 @@ code {
     font-weight: 400;
 }
 
-.header-controls {
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
-}
-
 .site-nav {
     display: flex;
     gap: 1.4rem;
@@ -165,8 +140,8 @@ code {
     color: var(--accent);
 }
 
-.theme-toggle,
 .nav-toggle {
+    display: none;
     font-family: var(--font-mono);
     font-size: 0.76rem;
     color: var(--ink-muted);
@@ -178,14 +153,9 @@ code {
     white-space: nowrap;
 }
 
-.theme-toggle:hover,
 .nav-toggle:hover {
     color: var(--accent);
     border-color: var(--accent);
-}
-
-.nav-toggle {
-    display: none;
 }
 
 /* Hero */

@@ -10,9 +10,10 @@
 
 ## Flagship Projects
 
-- [TimeEngine](https://github.com/1SHAMAY1/TimeEngine) ([Docs](https://1shamay1.github.io/TimeEngine/)): Cross-platform C++20 Integrated Game Development Environment (IGDE) unifying an ECS runtime, 32 built-in asset editors, Velox XPBD physics, native ForgeUI, and TScript/C++ tooling.
-- [ForgeUI](https://github.com/TimeEngineOrg/ForgeUI): Lightweight, zero-heap, data-oriented immediate-mode C++20 GUI library with a two-pass SoA flexbox solver and single-draw-call SDF/MSDF uber-shader across DX11, Metal, OpenGL 3.3+, GLES 3.0, and Vulkan.
-- [Velox](https://github.com/1SHAMAY1/Velox): High-performance 2D & 3D physics engine in C++20 using Data-Oriented ECS, AVX2 SoA SIMD, XPBD constraint solver, dynamic SAH 3D BVH, GJK/EPA, swept CCD, `extern "C"` APIs (C++ headers), 26 automated tests, and prebuilt `v0.1.0` releases.
+- [TimeEngine](https://github.com/TimeEngineOrg/TimeEngine) ([Docs](https://timeengineorg.github.io/TimeEngine/)): Cross-platform C++20 Integrated Game Development Environment (IGDE) unifying an ECS runtime, 32 built-in asset editors, Velox XPBD physics, native ForgeUI, TScript/C++ tooling, and 3 Shipping / 8 experimental plugins.
+- [ForgeUI](https://github.com/TimeEngineOrg/ForgeUI): Lightweight, zero-heap, data-oriented immediate-mode C++20 GUI library (`v0.1.2`) with a two-pass SoA flexbox solver and single-draw-call SDF/MSDF uber-shader across DX11, Metal, OpenGL 3.3+, GLES 3.0, and Vulkan.
+- [Velox](https://github.com/TimeEngineOrg/Velox): High-performance 2D & 3D physics engine in C++20 using Data-Oriented ECS, AVX2 SoA SIMD, XPBD constraint solver, dynamic SAH 3D BVH, GJK/EPA, swept CCD, `extern "C"` APIs (C++ headers), 26 CTest suites, and prebuilt `v0.1.2` releases.
+- [Customizable Logger](https://github.com/TimeEngineOrg/Customizable_Logger): Zero-dependency C++17 async logger (`v1.0.0`) with a 1,024-entry thread-safe ring buffer, custom ANSI-colored levels, prefix filters, and NDJSON file output (tested across 7 compilers).
 - [Unreal Essential Suite](https://github.com/1SHAMAY1/Unreal-Essential-Suite) ([Portal](https://1shamay1.github.io/Unreal-Essential-Suite/)): 8 modular, MIT-licensed C++ & Blueprint plugins for UE5 (5.3–5.5 & 5.8+) covering locomotion, camera, quests, interactions, inventory, CommonUI menus, asset validation, and Blueprint-to-C++ migration (110 automated tests).
 - [UMA SoC Interconnect](https://github.com/1SHAMAY1/UMA_SoC_Interconnect): Synthesizable SystemVerilog 2x1 AXI4 crossbar and unified memory controller with GPU-priority arbitration.
 - [GPU Compute Core](https://github.com/1SHAMAY1/GPU_Compute_Core): 32-lane SIMT Streaming Multiprocessor integrated with a hardware Ray-Tracing Compute Unit (RTCU).

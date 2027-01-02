@@ -136,6 +136,7 @@
                     </dl>
                     <p class="entry-links">
                         <a href="https://github.com/TimeEngineOrg/ForgeUI" target="_blank" rel="noopener">Repository &rarr;</a>
+                        <a href="https://github.com/TimeEngineOrg/ForgeUI/releases/latest" target="_blank" rel="noopener">v0.1.2 Release &rarr;</a>
                         <a href="https://raw.githubusercontent.com/TimeEngineOrg/ForgeUI/main/docs/images/comparison_forgeui_vs_imgui.png" target="_blank" rel="noopener">Full comparison vs Dear ImGui &rarr;</a>
                     </p>
                 </div>
@@ -152,12 +153,12 @@
             <article class="entry">
                 <div class="entry-info">
                     <p class="entry-meta">01.2 &middot; 2D &amp; 3D Physics Engine &middot; C++20 &middot; MIT</p>
-                    <h3><a href="https://github.com/1SHAMAY1/Velox" target="_blank" rel="noopener">Velox (2D &amp; 3D)</a></h3>
+                    <h3><a href="https://github.com/TimeEngineOrg/Velox" target="_blank" rel="noopener">Velox (2D &amp; 3D)</a></h3>
                     <p class="entry-summary">
                         Lightweight 2D and 3D XPBD physics engine built on a cache-aligned Data-Oriented ECS,
                         AVX2 SoA SIMD math, and a zero-allocation <code>Velox::JobSystem</code>. Ships with
                         <code>extern &quot;C&quot;</code> APIs (<code>Velox::EntityID</code>, C++ headers), a Raylib
-                        visualizer, 26 automated tests, and prebuilt <code>v0.1.0</code> releases (Win/Linux/macOS).
+                        visualizer (18 2D + 8 3D scenes), 26 CTest suites, and prebuilt <code>v0.1.2</code> releases (Win/Linux/macOS).
                     </p>
                     <dl class="spec-list">
                         <dt>3D Core</dt>
@@ -168,13 +169,13 @@
                         <dd>Tested live against Box3D, Jolt 5.2, Bullet 3.25, Box2D 2.4.1, and Chipmunk2D 7.0.3 (see <a href="#benchmarks">benchmarks below</a>).</dd>
                     </dl>
                     <p class="entry-links">
-                        <a href="https://github.com/1SHAMAY1/Velox" target="_blank" rel="noopener">Repository &rarr;</a>
-                        <a href="https://github.com/1SHAMAY1/Velox/releases/latest" target="_blank" rel="noopener">Latest Release &rarr;</a>
+                        <a href="https://github.com/TimeEngineOrg/Velox" target="_blank" rel="noopener">Repository &rarr;</a>
+                        <a href="https://github.com/TimeEngineOrg/Velox/releases/latest" target="_blank" rel="noopener">v0.1.2 Release &rarr;</a>
                     </p>
                 </div>
                 <figure class="entry-media">
                     <div class="mark-frame">
-                        <img src="https://raw.githubusercontent.com/1SHAMAY1/Velox/main/assets/velox_icon_window.png"
+                        <img src="https://raw.githubusercontent.com/TimeEngineOrg/Velox/main/assets/velox_icon_window.png"
                             alt="Velox Physics Engine logo" width="68" height="68" loading="lazy" class="mark-img">
                         <div class="mark-stats">
                             <div><strong>572 KB</strong><span>500-body 3D chain mem</span></div>
@@ -190,7 +191,7 @@
             <article class="entry">
                 <div class="entry-info">
                     <p class="entry-meta">01.3 &middot; Integrated Game Dev Environment &middot; C++20 &middot; MIT</p>
-                    <h3><a href="https://github.com/1SHAMAY1/TimeEngine" target="_blank" rel="noopener">TimeEngine</a></h3>
+                    <h3><a href="https://github.com/TimeEngineOrg/TimeEngine" target="_blank" rel="noopener">TimeEngine</a></h3>
                     <p class="entry-summary">
                         Cross-platform Integrated Game Development Environment (IGDE) that eliminates constant
                         context-switching between art apps, IDEs, asset tools, and engine runtimes by unifying
@@ -200,26 +201,21 @@
                         <dt>Runtime</dt>
                         <dd>39 scene + 2 network ECS components, Velox XPBD physics, batched <code>Renderer2D</code>, audio buses, TScript/C++ hybrid tooling (48.9M ops/s ECS iteration in headless stress tests).</dd>
                         <dt>Tooling</dt>
-                        <dd>32 registered asset editors, native ForgeUI (<code>TimeGUI</code> / <code>TimeHUD</code>), <code>TimeEngineCLI</code>, 4 Shipping &amp; 8 experimental plugins.</dd>
+                        <dd>32 registered asset editors, native ForgeUI (<code>TimeGUI</code> / <code>TimeHUD</code>), <code>TimeEngineCLI</code>, 3 Shipping &amp; 8 active experimental plugins.</dd>
                         <dt>Platforms</dt>
                         <dd>Windows (MSVC/Clang/MinGW), macOS (Xcode/Make), Linux (GCC/Clang).</dd>
                     </dl>
                     <p class="entry-links">
-                        <a href="https://github.com/1SHAMAY1/TimeEngine" target="_blank" rel="noopener">Repository &rarr;</a>
-                        <a href="https://1shamay1.github.io/TimeEngine/" target="_blank" rel="noopener">Documentation &rarr;</a>
+                        <a href="https://github.com/TimeEngineOrg/TimeEngine" target="_blank" rel="noopener">Repository &rarr;</a>
+                        <a href="https://timeengineorg.github.io/TimeEngine/" target="_blank" rel="noopener">Documentation &rarr;</a>
                     </p>
                 </div>
                 <figure class="entry-media">
-                    <div class="mark-frame">
-                        <img src="https://raw.githubusercontent.com/1SHAMAY1/TimeEngine/main/Resources/Branding/TimeEngineIcon.png"
-                            alt="TimeEngine logo" width="68" height="68" loading="lazy" class="mark-img">
-                        <div class="mark-stats">
-                            <div><strong>32</strong><span>Built-in asset editors</span></div>
-                            <div><strong>39</strong><span>ECS scene components</span></div>
-                            <div><strong>5 APIs</strong><span>GL, VK, Metal, DX11, GLES</span></div>
-                        </div>
-                    </div>
-                    <figcaption>Core 2D runtime and editors are implemented today; deterministic snapshot rewind and 3D rendering remain active goals.</figcaption>
+                    <a href="https://github.com/TimeEngineOrg/TimeEngine" target="_blank" rel="noopener">
+                        <img src="https://raw.githubusercontent.com/TimeEngineOrg/TimeEngine/main/Resources/Media/Screenshots/Editor_Viewport_Scene.png"
+                            alt="TimeEngine 2D Scene Editor and viewport" width="1280" height="720" loading="lazy">
+                    </a>
+                    <figcaption>TimeEngine viewport &amp; 2D scene editor (32 asset editors, 39 ECS components, 5 graphics APIs). Deterministic rewind &amp; 3D remain active goals.</figcaption>
                 </figure>
             </article>
 
@@ -264,7 +260,7 @@
             </div>
             <p class="section-note">
                 Compiled and executed natively, single-threaded at 60 Hz on identical hardware against Box3D,
-                Bullet 3.25, and Jolt 5.2 (source: <a href="https://github.com/1SHAMAY1/Velox#performance-benchmarks" target="_blank" rel="noopener">Velox README</a>).
+                Bullet 3.25, and Jolt 5.2 (source: <a href="https://github.com/TimeEngineOrg/Velox/blob/main/docs/benchmarks.md" target="_blank" rel="noopener">Velox benchmarks.md</a>).
             </p>
             <div class="table-scroll">
                 <table class="data-table">
@@ -382,10 +378,10 @@
                     <span class="ledger-desc">Bare-metal C driver with 32-byte aligned 256-entry command ring buffer (<code>0x40000000</code>), MMIO map (<code>0x80000000</code>), and doorbell dispatch.</span>
                     <span class="ledger-stack">C &middot; MMIO</span>
                 </a>
-                <a class="ledger-row" href="https://github.com/1SHAMAY1/Customizable_Logger" target="_blank" rel="noopener">
+                <a class="ledger-row" href="https://github.com/TimeEngineOrg/Customizable_Logger" target="_blank" rel="noopener">
                     <span class="ledger-name">Customizable Logger</span>
-                    <span class="ledger-desc">Lightweight C++ logger with ANSI color-coded levels, tag-style categories, runtime prefix filtering, millisecond timestamps, and JSON file output.</span>
-                    <span class="ledger-stack">C++ &middot; Utility</span>
+                    <span class="ledger-desc">Zero-dependency C++17 async logger (<code>v1.0.0</code>) with 1,024-entry thread-safe ring buffer, ANSI-colored levels, prefix filters, and NDJSON file output. Tested on 7 compilers.</span>
+                    <span class="ledger-stack">C++17 &middot; Async</span>
                 </a>
                 <a class="ledger-row" href="https://github.com/1SHAMAY1/DSAUtility" target="_blank" rel="noopener">
                     <span class="ledger-name">DSA Utility</span>
